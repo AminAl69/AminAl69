@@ -1,19 +1,19 @@
 
-# Hi, I'm Amin Al 👋
+# Hi, I'm Amin Al 
 
-🎓 Information Systems Security Student at Tongmyong University, South Korea.
+ Information Systems Security Student at Tongmyong University, South Korea.
 
-🔐 Passionate about Cybersecurity, Network Security, and Information Technology.
+ Passionate about Cybersecurity, Network Security, and Information Technology.
 
-## 👨‍💻 About Me
+## About Me
 
-- 🎓 Studying Information Systems Security.
-- 🌱 Learning Cybersecurity, Linux, and Computer Networking.
-- 💻 Practicing Python, Git, and GitHub.
-- 🔍 Interested in system security, privacy, and secure technologies.
-- 🎯 Working toward a career in Cybersecurity.
+-  Studying Information Systems Security.
+-  Learning Cybersecurity, Linux, and Computer Networking.
+-  Practicing Python, Git, and GitHub.
+-  Interested in system security, privacy, and secure technologies.
+-  Working toward a career in Cybersecurity.
 
-## 🛠️ Technical Skills & Tools
+## Technical Skills & Tools
 
 - **Programming:** Python, C
 - **Operating Systems:** Linux, CentOS, Tails OS
@@ -21,7 +21,7 @@
 - **Tools:** Git, GitHub, VS Code, VirtualBox
 - **Data Tools:** Pandas, Excel, Tabulate
 
-## 🚀 Projects
+## Projects
 
 ### 1. Open Source Practice
 Learning Git, GitHub, collaboration, and Python through practical assignments.
@@ -41,18 +41,18 @@ A Linux-based FTP server setup and file transfer practice using vsftpd.
 ### 6. Tails OS Exploration
 Exploring Linux, privacy, and secure operating system technologies.
 
-## 📚 Currently Learning
+## Currently Learning
 
 - Cybersecurity Fundamentals
 - Linux System Administration
 - Network Security
 - Information Security
 
-## 🤝 Connect With Me
+## Connect With Me
 
 - **LinkedIn:** [Amin Al](https://www.linkedin.com/in/amin-al-77368b417/)
 - **GitHub:** [AminAl69](https://github.com/AminAl69)
 
 ---
-⭐ Always learning, building, and improving my cybersecurity skills.
+Always learning, building, and improving my cybersecurity skills.
 
