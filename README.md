@@ -1,5 +1,5 @@
 
-# Hi, I'm Amin Al 
+# Hi, I'm AL AMIN
 
  Information Systems Security Student at Tongmyong University, South Korea.
 
